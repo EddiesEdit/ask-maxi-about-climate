@@ -1,0 +1,20 @@
+[project]
+name = "ask-maxi-about-climate"
+version = "0.1.0"
+description = "This is a climate RAG System, "
+readme = "README.md"
+requires-python = ">=3.12.10"
+dependencies = [
+    "deepagents>=0.7.53",
+    "dotenv>=0.9.9",
+    "langchain-core>=1.9.4",
+    "langchain-openai>=1.8.9",
+    "langchain-text-splitters>=1.2.0",
+    "pypdf>=7.4.0",
+    "streamlit>=1.68.0",
+]
+
+[dependency-groups]
+dev = [
+    "pip==25.0.1",
+]
